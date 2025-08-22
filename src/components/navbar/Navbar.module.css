@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f0fdff;
+  padding: 0 20px;
+}
+
+.logoContainer {
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+}
+
+.menu {
+  background: transparent;
+  border-bottom: none;
+  flex: 1;
+}
+
+.mobileMenuBtn {
+  display: none;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .desktopMenu {
+    display: none;
+  }
+
+  .mobileMenuBtn {
+    display: inline-block;
+  }
+}
+
+@media (min-width: 769px) {
+  .desktopMenu {
+    display: block;
+  }
+
+  .mobileMenuBtn {
+    display: none;
+  }
+}

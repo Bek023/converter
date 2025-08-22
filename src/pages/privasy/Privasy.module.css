@@ -1,0 +1,168 @@
+.container {
+  padding: 40px 20px;
+  color: #26292e;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 60px;
+}
+
+.header h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.header p {
+  font-weight: 400;
+  font-size: 0.9rem;
+  margin: 5px 0;
+  line-height: 1.5;
+  color: #4a4a4a;
+}
+
+.dataSecurity {
+  text-align: center;
+  padding: 20px 10px 50px;
+}
+
+.dataSecurity h3 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.dataSecurity p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+
+.card {
+  min-height: 220px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.05);
+  transition: transform 0.3s ease;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.icon {
+  margin-bottom: 10px;
+}
+
+.icon svg {
+  display: inline-block;
+}
+
+.orgSecurity {
+  padding: 40px 20px;
+  border-radius: 10px;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #292d36;
+}
+
+.orgSecurity h3 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.orgSecurity p {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 0.95rem;
+  text-align: center;
+  color: #555a66;
+}
+
+.orgCard {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px 20px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  transition: box-shadow 0.3s ease;
+}
+
+.orgCard:hover {
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.1);
+}
+
+.orgIcon {
+  font-size: 1.8rem;
+  color: #8a7ff6;
+}
+
+.orgCard h4 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #26292e;
+}
+
+.orgCard p {
+  font-size: 0.85rem;
+  color: #666b79;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .header h2 {
+    font-size: 1.7rem;
+  }
+
+  .dataSecurity h3,
+  .orgSecurity h3 {
+    font-size: 1.3rem;
+  }
+
+  .orgCard {
+    align-items: center;
+    text-align: center;
+  }
+
+  .orgCard p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 15px;
+  }
+  .header h2 {
+    font-size: 1.5rem;
+  }
+  .header p {
+    font-size: 0.85rem;
+  }
+  .dataSecurity p,
+  .orgSecurity p {
+    font-size: 0.85rem;
+  }
+  .orgCard h4 {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,161 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #f7fcfd;
+  color: #26292e;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 50px;
+}
+
+.header h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: #4a4a4a;
+}
+
+.postCards {
+  margin-bottom: 60px;
+}
+
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgb(0 0 0 / 0.07);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.postImage {
+  height: 150px;
+  object-fit: cover;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 15px 20px 8px;
+}
+
+.description {
+  font-size: 0.85rem;
+  color: #555a66;
+  margin: 0 20px 15px;
+  height: 45px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px 15px;
+}
+
+.meta {
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.readMoreBtn {
+  background: #7e54f6;
+  border: none;
+  font-size: 0.75rem;
+  padding: 4px 12px;
+}
+
+.readMoreBtn:hover,
+.readMoreBtn:focus {
+  background: #6939d5;
+  color: white;
+}
+
+.featured {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 0.1);
+  margin-bottom: 40px;
+}
+
+.featuredReverse {
+  margin-top: 40px;
+}
+
+.featuredText {
+  padding: 0 20px;
+}
+
+.featuredText h3 {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.featuredText p {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #222;
+}
+
+.featuredImage {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: contain;
+  max-height: 220px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .header h2 {
+    font-size: 1.6rem;
+  }
+  .postImage {
+    height: 130px;
+  }
+  .title {
+    font-size: 0.9rem;
+  }
+  .featuredText h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 15px;
+  }
+  .header h2 {
+    font-size: 1.3rem;
+  }
+  .header p {
+    font-size: 0.8rem;
+  }
+  .description {
+    height: auto;
+  }
+  .featuredImage {
+    max-height: 180px;
+  }
+  .featuredText p {
+    font-size: 0.9rem;
+  }
+}

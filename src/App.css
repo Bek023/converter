@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: auto;
+}
+:global(.ant-menu-item-selected) {
+  color: #1890ff !important;
+  border-bottom: 2px solid #1890ff !important;
+}
+
+:where(.css-dev-only-do-not-override-1v28nim).ant-segmented.ant-segmented-lg
+  .ant-segmented-item-label {
+  width: 100px;
+}
+.ant-layout {
+  flex: none !important;
+}
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  :where(.css-dev-only-do-not-override-1v28nim).ant-segmented.ant-segmented-lg
+    .ant-segmented-item-label {
+    width: 60px !important;
+  }
+  :where(.css-dev-only-do-not-override-1v28nim).ant-segmented
+    .ant-segmented-item-label {
+    padding: 0 !important;
+  }
+}

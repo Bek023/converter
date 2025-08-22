@@ -1,0 +1,160 @@
+.title {
+  color: white !important;
+  margin: 0 !important;
+}
+
+.content {
+  padding: 24px;
+}
+
+.mainRow {
+  margin-bottom: 24px;
+}
+
+.uploadCard,
+.optionsCard,
+.resultsCard {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  transition: all 0.3s;
+}
+
+.uploadCard:hover,
+.optionsCard:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.uploadArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.uploader {
+  padding: 32px 16px;
+  border-radius: 8px;
+  background-color: #fafafa;
+  border: 1px dashed #d9d9d9;
+  width: 100%;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.uploader:hover {
+  border-color: #1890ff;
+}
+
+.uploadIcon {
+  font-size: 48px;
+  color: #1890ff;
+  margin-bottom: 16px;
+}
+
+.uploadText {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #262626;
+}
+
+.uploadHint {
+  color: #8c8c8c;
+  margin-bottom: 0;
+}
+
+.fileInfo {
+  background-color: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.slider {
+  margin: 24px 0;
+}
+
+.rangeDisplay {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.rangeDisplay .ant-typography:first-child {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.downloadBtn {
+  background-color: #52c41a;
+  color: white;
+  border: none;
+}
+
+.downloadBtn:hover {
+  background-color: #73d13d;
+  color: white;
+}
+
+.resultFile {
+  transition: all 0.3s;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.resultFile:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.downloadIcon {
+  color: #1890ff;
+  font-size: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .content {
+    padding: 16px;
+  }
+
+  .header {
+    padding: 0 16px;
+  }
+
+  .title {
+    font-size: 18px !important;
+  }
+
+  .uploadIcon {
+    font-size: 36px;
+  }
+
+  .uploadText {
+    font-size: 14px;
+  }
+
+  .mainRow {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .alert {
+    margin-bottom: 16px;
+  }
+
+  .uploader {
+    padding: 24px 12px;
+  }
+}

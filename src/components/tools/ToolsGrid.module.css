@@ -1,0 +1,52 @@
+.wrapper {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f0fdff;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 24px;
+}
+
+.segmentWrapper {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  border-radius: 12px !important;
+  text-align: left;
+  height: 100%;
+  background: #fff;
+  transition: all 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-3px);
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.cardDesc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}

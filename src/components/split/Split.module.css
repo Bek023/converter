@@ -1,0 +1,15 @@
+.container {
+  padding: 16px;
+}
+
+.rangeRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.splitBtn {
+  width: 100%;
+  margin-top: 20px;
+}

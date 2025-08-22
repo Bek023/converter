@@ -1,0 +1,11 @@
+.fileList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.card {
+  width: 150px;
+  text-align: center;
+}
